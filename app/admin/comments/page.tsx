@@ -62,7 +62,7 @@ export default function AdminCommentsPage() {
       return
     }
 
-    setRows((data || []) as CommentRow[])
+    setRows((data || []) as unknown as CommentRow[])
   }
 
   async function closeComment(id: string) {

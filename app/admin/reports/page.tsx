@@ -82,7 +82,7 @@ export default function ReportsPage() {
       return
     }
 
-    setRows((data || []) as ReportRow[])
+    setRows((data || []) as unknown as ReportRow[])
   }
 
   return (
